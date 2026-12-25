@@ -3,7 +3,7 @@ date: 2026-12-25
 title: "在MuseScore里写古琴减字谱"
 blog_tags: [behind the scenes]
 subtitle: "免费的减字谱插件和字体"
-image: '/static/images/jianzipu-cover.webp'
+image: '/static/images/jianzipu-cover-2.webp'
 description: "我为什么给MuseScore做了一个减字谱插件，还做了一款减字谱字体。"
 seo:
   page_description: "布林斯利（Brinsley Morrison）介绍他制作的Jianzipu Notation：在MuseScore Studio 4里写古琴减字谱的免费插件，以及配套的减字谱楷体字体。"
@@ -27,7 +27,7 @@ Frank Leng给MuseScore 3写过一个插件，叫[Guqin JianZiPu Editor](https://
 
 减字在MuseScore左侧有自己的面板，最上面是一到七弦，下面是常用指法。把字放到音符上，下面会打开一个弹窗，跟MuseScore的力度弹窗差不多，右手指法、左手手指和徽位都在里面选。同一行的减字高低一致，位置不够时小节会自动变宽。
 
-![MuseScore界面，左边是减字谱面板，一个减字下面开着弹窗](/static/images/jianzipu-popup.webp)
+![MuseScore界面，左边是减字谱面板，一个减字下面开着弹窗](/static/images/jianzipu-popup-2.webp)
 
 图里的谱子是《酒狂》，相传为阮籍所作。减字依据1425年的《神奇秘谱》，节奏依据姚丙炎的打谱。
 
@@ -35,9 +35,9 @@ Frank Leng给MuseScore 3写过一个插件，叫[Guqin JianZiPu Editor](https://
 
 减字由几个部件拼成，组合起来有几百万种，不可能一个一个去画。刚开始，部件经常叠在一起或者挤得太近，我就拍了几页专业印刷的琴谱，照着调整间距。布局对了以后，笔画还是很生硬，像小孩子学写字，又反复改了很多遍，才有了现在的毛笔笔画。
 
-![红色练字格里的四个减字，用这款字体写成](/static/images/jianzipu-font.webp)
+![红色练字格里的四个减字，用这款字体写成](/static/images/jianzipu-font-2.webp)
 
-这款字体叫Jianzipu Kai，里面有大约四千个图块，拼成一个字的时候，左手手指、徽位、指法和弦数互不相碰。笔画取自台湾数位发展部的TW-Kai（全字庫正楷體）。不用MuseScore也能用它，比如在LibreOffice里或者网页上。
+这款字体叫Jianzipu Kai，里面有五千多个图块，拼成一个字的时候，左手手指、徽位、指法和弦数互不相碰。笔画取自台湾数位发展部的TW-Kai（全字庫正楷體）。不用MuseScore也能用它，比如在LibreOffice里或者网页上。
 
 ## 试一试
 
