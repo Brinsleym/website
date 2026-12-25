@@ -3,7 +3,7 @@ date: 2026-12-25
 title: "Writing Guqin Tablature in MuseScore"
 blog_tags: [behind the scenes]
 subtitle: "A free plugin and font for jianzipu"
-image: '/static/images/jianzipu-1.webp'
+image: '/static/images/jianzipu-cover.webp'
 description: "Why I made a MuseScore plugin and a font for jianzipu, the tablature of the guqin."
 seo:
   page_description: "Brinsley Morrison on making Jianzipu Notation, a free MuseScore Studio 4 plugin and brush font for jianzipu (古琴减字谱), the tablature of the guqin."
@@ -37,10 +37,8 @@ A jianzipu character is put together from parts, and there are millions of possi
 
 ![Four characters in the font, in the red squares of a copybook](/static/images/jianzipu-font.webp)
 
-The font is called Jianzipu Kai. It has about 4,000 drawings, and combines them so that the finger, position, technique and string share one square without touching. The strokes come from TW-Kai, a font published by Taiwan's Ministry of Digital Affairs. It works outside MuseScore too, for example in LibreOffice or on a web page. The book at the top of this page is a 3D render, and its pages are set in Jianzipu Kai.
+The font is called Jianzipu Kai. It has about 4,000 drawings, and combines them so that the finger, position, technique and string share one square without touching. The strokes come from TW-Kai, a font published by Taiwan's Ministry of Digital Affairs. It works outside MuseScore too, for example in LibreOffice or on a web page.
 
 ## Try it
 
 You can try the popup [on the website](https://jianzipu.brinsleymorrison.com) without installing anything. The plugin has an installer for Windows and needs MuseScore Studio 4.7 or later. Both [the plugin](https://github.com/Brinsleym/jianzipu-musescore4-plugin) and [the font](https://github.com/Brinsleym/jianzipu-kai-font) are on GitHub.
-
-I made them with the help of AI: Claude wrote the code and the scripts that draw the font. The short spellings behind the characters are Yijun Hu's, from the [Noto Qin Jianzipu](https://github.com/Adrakaris/guqin-jianzipu-font) font. If a character is wrong or missing, please [open an issue](https://github.com/Brinsleym/jianzipu-musescore4-plugin/issues/new/choose). A photo of the printed notation helps a lot.

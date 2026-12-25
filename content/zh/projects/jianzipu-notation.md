@@ -3,7 +3,7 @@ date: 2026-12-25
 title: "在MuseScore里写古琴减字谱"
 blog_tags: [behind the scenes]
 subtitle: "免费的减字谱插件和字体"
-image: '/static/images/jianzipu-1.webp'
+image: '/static/images/jianzipu-cover.webp'
 description: "我为什么给MuseScore做了一个减字谱插件，还做了一款减字谱字体。"
 seo:
   page_description: "布林斯利（Brinsley Morrison）介绍他制作的Jianzipu Notation：在MuseScore Studio 4里写古琴减字谱的免费插件，以及配套的减字谱楷体字体。"
@@ -37,10 +37,8 @@ Frank Leng给MuseScore 3写过一个插件，叫[Guqin JianZiPu Editor](https://
 
 ![红色练字格里的四个减字，用这款字体写成](/static/images/jianzipu-font.webp)
 
-这款字体叫Jianzipu Kai，里面有大约四千个图块，拼成一个字的时候，左手手指、徽位、指法和弦数互不相碰。笔画取自台湾数位发展部的TW-Kai（全字庫正楷體）。不用MuseScore也能用它，比如在LibreOffice里或者网页上。本文开头那本书是三维渲染图，书页上的字就是用Jianzipu Kai排的。
+这款字体叫Jianzipu Kai，里面有大约四千个图块，拼成一个字的时候，左手手指、徽位、指法和弦数互不相碰。笔画取自台湾数位发展部的TW-Kai（全字庫正楷體）。不用MuseScore也能用它，比如在LibreOffice里或者网页上。
 
 ## 试一试
 
 不用安装，在[插件的网站](https://jianzipu.brinsleymorrison.com/zh)上就能试用弹窗。插件有Windows的安装程序，需要MuseScore Studio 4.7或更高版本。[插件](https://github.com/Brinsleym/jianzipu-musescore4-plugin/blob/main/README.zh-CN.md)和[字体](https://github.com/Brinsleym/jianzipu-kai-font/blob/main/README.zh-CN.md)都放在GitHub上。
-
-制作时用了AI，代码和画字体的脚本是Claude写的。减字背后的拼写沿用了Yijun Hu给[Noto Qin Jianzipu](https://github.com/Adrakaris/guqin-jianzipu-font)字体定的那一套。如果发现哪个减字不对，或者缺了哪个，请[提一个issue](https://github.com/Brinsleym/jianzipu-musescore4-plugin/issues/new/choose)，最好附上一张琴谱的照片。

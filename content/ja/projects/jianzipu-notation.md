@@ -3,7 +3,7 @@ date: 2026-12-25
 title: "MuseScoreで減字譜を書く"
 blog_tags: [behind the scenes]
 subtitle: "古琴のための無料プラグインとフォント"
-image: '/static/images/jianzipu-1.webp'
+image: '/static/images/jianzipu-cover.webp'
 description: "古琴の減字譜を書くためのMuseScoreプラグインとフォントを作った理由。"
 seo:
   page_description: "森沢淋（Brinsley Morrison）が制作した、MuseScore Studio 4で古琴の減字譜を書くための無料プラグインJianzipu Notationと、専用の筆書体フォントを紹介します。"
@@ -37,10 +37,8 @@ MuseScoreの左側に減字譜のパレットが加わります。一番上に�
 
 ![練習帳の赤いマス目に入った四つの減字](/static/images/jianzipu-font.webp)
 
-フォントの名前はJianzipu Kaiです。約4,000個の図形が入っていて、指、位置、奏法、弦が互いに触れないように組み合わされます。筆の線は、台湾のデジタル発展省が公開しているTW-Kai（全字庫正楷體）から取りました。LibreOfficeやウェブページなど、MuseScore以外でも使えます。このページの一番上の本は3Dレンダリングで、紙面はJianzipu Kaiで組んだものです。
+フォントの名前はJianzipu Kaiです。約4,000個の図形が入っていて、指、位置、奏法、弦が互いに触れないように組み合わされます。筆の線は、台湾のデジタル発展省が公開しているTW-Kai（全字庫正楷體）から取りました。LibreOfficeやウェブページなど、MuseScore以外でも使えます。
 
 ## 試してみる
 
 ポップアップは、インストールしなくても[サイト](https://jianzipu.brinsleymorrison.com)（英語・中国語）で試せます。プラグインにはWindows用のインストーラーがあり、MuseScore Studio 4.7以降が必要です。[プラグイン](https://github.com/Brinsleym/jianzipu-musescore4-plugin)と[フォント](https://github.com/Brinsleym/jianzipu-kai-font)はGitHubで公開しています。
-
-制作にはAIを使い、コードとフォントを描くスクリプトはClaudeが書きました。減字を表す短い綴りは、Yijun Huさんが[Noto Qin Jianzipu](https://github.com/Adrakaris/guqin-jianzipu-font)フォントのために決めたものです。間違っている文字や足りない文字があれば、[issue](https://github.com/Brinsleym/jianzipu-musescore4-plugin/issues/new/choose)で知らせてください。印刷された譜面の写真があると助かります。
