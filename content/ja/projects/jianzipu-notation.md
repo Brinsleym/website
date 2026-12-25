@@ -3,7 +3,7 @@ date: 2026-12-25
 title: "MuseScoreで減字譜を書く"
 blog_tags: [behind the scenes]
 subtitle: "古琴のための無料プラグインとフォント"
-image: '/static/images/jianzipu-cover.webp'
+image: '/static/images/jianzipu-cover-2.webp'
 description: "古琴の減字譜を書くためのMuseScoreプラグインとフォントを作った理由。"
 seo:
   page_description: "森沢淋（Brinsley Morrison）が制作した、MuseScore Studio 4で古琴の減字譜を書くための無料プラグインJianzipu Notationと、専用の筆書体フォントを紹介します。"
@@ -27,7 +27,7 @@ MuseScore 3用には、Frank Lengさんの[Guqin JianZiPu Editor](https://github
 
 MuseScoreの左側に減字譜のパレットが加わります。一番上に一弦から七弦まで、その下によく使う奏法が並びます。音符に置くと文字の下にポップアップが開き、右手の奏法、左手の指、押さえる位置を選べます。強弱記号のポップアップとよく似た形です。同じ段の減字は高さがそろい、場所が足りなければ小節の幅が広がります。
 
-![左に減字譜のパレット、減字の下にポップアップが開いているMuseScoreの画面](/static/images/jianzipu-popup.webp)
+![左に減字譜のパレット、減字の下にポップアップが開いているMuseScoreの画面](/static/images/jianzipu-popup-2.webp)
 
 画像の楽譜は、阮籍の作と伝えられる『酒狂』です。減字は1425年の『神奇秘譜』に、リズムは姚丙炎の版に従っています。
 
@@ -35,9 +35,9 @@ MuseScoreの左側に減字譜のパレットが加わります。一番上に�
 
 減字はいくつかの部品を組み合わせた文字です。組み合わせは何百万通りもあるので、一つずつ描くわけにはいきません。最初は部品が重なったり、近すぎたりしていました。そこで、きちんと印刷された古琴譜のページを写真に撮り、それを見ながら間隔を直しました。配置は良くなったものの、線は硬く、子どもが書いた漢字のようでした。今の筆の線になるまで、さらに何度も直しています。
 
-![練習帳の赤いマス目に入った四つの減字](/static/images/jianzipu-font.webp)
+![練習帳の赤いマス目に入った四つの減字](/static/images/jianzipu-font-2.webp)
 
-フォントの名前はJianzipu Kaiです。約4,000個の図形が入っていて、指、位置、奏法、弦が互いに触れないように組み合わされます。筆の線は、台湾のデジタル発展省が公開しているTW-Kai（全字庫正楷體）から取りました。LibreOfficeやウェブページなど、MuseScore以外でも使えます。
+フォントの名前はJianzipu Kaiです。5,000個を超える図形が入っていて、指、位置、奏法、弦が互いに触れないように組み合わされます。筆の線は、台湾のデジタル発展省が公開しているTW-Kai（全字庫正楷體）から取りました。LibreOfficeやウェブページなど、MuseScore以外でも使えます。
 
 ## 試してみる
 

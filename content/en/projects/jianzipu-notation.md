@@ -3,7 +3,7 @@ date: 2026-12-25
 title: "Writing Guqin Tablature in MuseScore"
 blog_tags: [behind the scenes]
 subtitle: "A free plugin and font for jianzipu"
-image: '/static/images/jianzipu-cover.webp'
+image: '/static/images/jianzipu-cover-2.webp'
 description: "Why I made a MuseScore plugin and a font for jianzipu, the tablature of the guqin."
 seo:
   page_description: "Brinsley Morrison on making Jianzipu Notation, a free MuseScore Studio 4 plugin and brush font for jianzipu (古琴减字谱), the tablature of the guqin."
@@ -27,7 +27,7 @@ Frank Leng had written a plugin for MuseScore 3, the [Guqin JianZiPu Editor](htt
 
 The characters have their own palette in MuseScore's side panel, with the seven strings at the top and the common techniques below them. When you put one on a note, a popup opens under it, much like the one MuseScore has for dynamics. That's where you choose the right-hand technique, the left-hand finger and its position. Characters on the same line stay level, and a bar gets wider if they need more room.
 
-![MuseScore with the jianzipu palette on the left and the popup open under a character](/static/images/jianzipu-popup.webp)
+![MuseScore with the jianzipu palette on the left and the popup open under a character](/static/images/jianzipu-popup-2.webp)
 
 The score in the picture is *Jiu Kuang* (酒狂, "Wine Mad"), which is attributed to Ruan Ji. The characters follow *Shenqi Mipu* (神奇秘谱), a handbook from 1425, and the rhythm follows Yao Bingyan's version.
 
@@ -35,9 +35,9 @@ The score in the picture is *Jiu Kuang* (酒狂, "Wine Mad"), which is attribute
 
 A jianzipu character is put together from parts, and there are millions of possible combinations, so drawing them one by one was out of the question. At first the parts overlapped or sat too close together. I photographed pages from professionally printed guqin scores and used those to work out the spacing. That fixed the layout, but the strokes were so blocky that they looked like a child's attempt at writing Chinese, and it took many more rounds to get to the brush strokes it has now.
 
-![Four characters in the font, in the red squares of a copybook](/static/images/jianzipu-font.webp)
+![Four characters in the font, in the red squares of a copybook](/static/images/jianzipu-font-2.webp)
 
-The font is called Jianzipu Kai. It has about 4,000 drawings, and combines them so that the finger, position, technique and string share one square without touching. The strokes come from TW-Kai, a font published by Taiwan's Ministry of Digital Affairs. It works outside MuseScore too, for example in LibreOffice or on a web page.
+The font is called Jianzipu Kai. It has more than 5,000 drawings, and combines them so that the finger, position, technique and string share one square without touching. The strokes come from TW-Kai, a font published by Taiwan's Ministry of Digital Affairs. It works outside MuseScore too, for example in LibreOffice or on a web page.
 
 ## Try it
 
